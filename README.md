@@ -96,4 +96,6 @@ storage/             Database SQLite
 
 ## Giấy phép
 
-Phát hành theo giấy phép [MIT](LICENSE) — tự do sử dụng, sao chép, sửa đổi và phân phối, kể cả cho mục đích thương mại, miễn là giữ nguyên thông báo bản quyền. Phần mềm được cung cấp "nguyên trạng", không kèm bảo đảm nào.
+Copyright © 2026 khahdihdz.
+
+Phát hành theo giấy phép [GNU General Public License v3.0 (GPL-3.0)](LICENSE) — tự do sử dụng, sao chép, sửa đổi và phân phối, kể cả cho mục đích thương mại; khi phân phối bản đã sửa đổi phải kèm mã nguồn và giữ nguyên giấy phép GPL. Phần mềm được cung cấp "nguyên trạng", không kèm bảo đảm nào.
