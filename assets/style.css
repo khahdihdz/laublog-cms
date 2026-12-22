@@ -20,7 +20,7 @@ main{padding:24px 16px 48px}
 .layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:32px;align-items:start}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}
 .card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
-.card-thumb img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.card-thumb{display:block}.card-thumb img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}
 .card-body{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1}
 .card-title{font-size:19px;line-height:1.35;margin:0}
 .card-title a{color:var(--text)}
@@ -44,7 +44,7 @@ main{padding:24px 16px 48px}
 .article-body code{background:var(--border);padding:1px 6px;border-radius:6px;font-size:.92em}
 .article-body pre code{background:transparent;padding:0}
 .article-body blockquote{border-left:4px solid var(--accent);margin:16px 0;padding:4px 16px;color:var(--muted)}
-.hero img{width:100%;aspect-ratio:1200/630;object-fit:cover;border-radius:var(--radius)}
+.hero img{width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;border-radius:var(--radius)}
 figure{margin:16px 0}figcaption{text-align:center;color:var(--muted);font-size:14px}
 .breadcrumbs{color:var(--muted);font-size:14px;margin-bottom:8px}
 .narrow{max-width:760px;margin:auto}.center{text-align:center}
@@ -95,11 +95,11 @@ legend{font-weight:800;padding:0 8px}
 .seo-checks{list-style:none;padding:0}
 .seo-checks li{margin:5px 0;font-size:15px}
 .seo-checks .pass{color:#15803d}.seo-checks .fail{color:#dc2626}
-.thumb-preview{width:100%;border-radius:10px;aspect-ratio:16/9;object-fit:cover}
+.thumb-preview{width:100%;height:auto;border-radius:10px;aspect-ratio:16/9;object-fit:cover}
 .form-narrow{max-width:680px}
 .media-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
 .media-item{margin:0;background:var(--surface);border:1px solid var(--border);border-radius:12px;overflow:hidden}
-.media-item img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.media-item img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}
 .media-item figcaption{padding:10px;text-align:left}
 .copy-path{cursor:pointer;word-break:break-all;display:block;font-size:13px}
 .login-page{display:grid;place-items:center;min-height:100vh}

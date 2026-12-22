@@ -127,7 +127,8 @@ if (!$installed && ($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'POST') {
             }
             $settings = [
                 'site_name' => $siteName, 'tagline' => $tagline,
-                'site_description' => $tagline !== '' ? $tagline : ($siteName . ' - blog chia sẻ game, tool và lập trình.'),
+                'site_description' => $siteName . ' - blog chia sẻ game, tool, lập trình và những thứ mình làm.'
+                    . ($tagline !== '' ? ' ' . $tagline . '.' : ''),
                 'og_image' => '/assets/og-default.svg', 'posts_per_page' => '9',
                 'comments_enabled' => '1', 'ga_id' => '',
             ];

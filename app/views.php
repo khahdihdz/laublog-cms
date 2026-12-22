@@ -124,7 +124,9 @@ function layout_foot(): void {
     <div>
       <p class="logo">🍲 <?= e($siteName) ?></p>
       <p><?= e(setting('tagline', '')) ?></p>
+      <?php if (setting('site_description', '') !== '' && setting('site_description', '') !== setting('tagline', '')): ?>
       <p><?= e(setting('site_description', '')) ?></p>
+      <?php endif; ?>
     </div>
     <nav aria-label="Chuyên mục">
       <h2>Chuyên mục</h2>
