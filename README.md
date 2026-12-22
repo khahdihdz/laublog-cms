@@ -93,3 +93,7 @@ storage/             Database SQLite
 - Đổi tên miền: sửa `site_url` trong `config.php` để canonical/sitemap đúng địa chỉ mới.
 - Sao lưu: copy thư mục `uploads/` + file `storage/blog.sqlite` (SQLite) hoặc export database MySQL.
 - Cài lại từ đầu: xóa `config.php`, `install.lock` và database cũ, rồi mở lại `install.php`.
+
+## Giấy phép
+
+Phát hành theo giấy phép [MIT](LICENSE) — tự do sử dụng, sao chép, sửa đổi và phân phối, kể cả cho mục đích thương mại, miễn là giữ nguyên thông báo bản quyền. Phần mềm được cung cấp "nguyên trạng", không kèm bảo đảm nào.
