@@ -4,6 +4,26 @@ Mã nguồn blog CMS viết bằng **PHP thuần** (không cần Composer, khôn
 
 Tối ưu **SEO** và **URL thân thiện** ngay từ đầu, giao diện tiếng Việt, chạy tốt trên shared hosting phổ biến.
 
+## Ảnh demo thực tế
+
+Ảnh chụp trực tiếp từ bản cài đặt thật với dữ liệu mẫu:
+
+**Trang chủ**
+
+![Trang chủ Lẩu Blog CMS](docs/screenshots/trang-chu.jpg)
+
+**Trang bài viết** — breadcrumb, ảnh bìa, bài liên quan, bình luận
+
+![Trang bài viết](docs/screenshots/bai-viet.jpg)
+
+**Soạn bài và SEO** — xem trước kết quả Google, checklist SEO chấm trực tiếp
+
+![Soạn bài và SEO](docs/screenshots/quan-tri-seo.jpg)
+
+**Trên điện thoại**
+
+![Trang chủ trên điện thoại](docs/screenshots/dien-thoai.jpg)
+
 ## Yêu cầu
 
 - PHP **8.1+** với extension: `pdo`, `mbstring`, và `pdo_sqlite` (cài nhanh) hoặc `pdo_mysql`
